@@ -11,132 +11,210 @@
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <header class="header">
+  <header class="site-header" id="site-header">
     <div class="header-inner">
-      <a href="./" class="logo">Freshoh</a>
-      <nav class="header-nav">
-        <a href="./#stories" class="nav-link active">Projects</a>
+      <a href="./" class="site-logo">Freshoh</a>
+      <nav class="site-nav">
+        <a href="./" class="active">Work</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
       </nav>
     </div>
   </header>
 
-  <section class="hero">
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
-      <p class="hero-label">Freshoh Works</p>
-      <h1 class="hero-title">파트너의 성장을 설계합니다</h1>
-      <p class="hero-subtitle">고객경험, 브랜드, 운영 — 프레시오가 현장에서 만든 변화의 기록</p>
-      <a href="#stories" class="hero-cta">프로젝트 보기</a>
-    </div>
-  </section>
+  <main class="portfolio">
+    <div class="filter-bar" id="filter-bar"></div>
+    <div class="portfolio-rows" id="portfolio-rows"></div>
+  </main>
 
-  <section class="stories-section" id="stories">
-    <div class="stories-container">
-      <h2 class="section-title">프로젝트</h2>
-      <p class="section-subtitle">프레시오의 에디토리얼과 프로젝트 기록</p>
-      <div class="stories-grid" id="stories-grid">
-
-      <article class="story-card featured">
-        <a href="./article/c2e8d805-2de4-465a-870d-15d303b80e57/" class="story-card-link">
-          <div class="story-image">
-            <div class="story-image-placeholder" style="background-image:url('./uploads/1774914875280-pjb2ml.jpg');background-size:cover;background-position:center;"></div>
-          </div>
-          <div class="story-overlay">
-            
-        <div class="story-meta">
-          <span class="story-category">운영</span>
-          <span class="story-divider">|</span>
-          <span class="story-date">2026.03.10</span>
-          <span class="story-divider">|</span>
-          <span class="story-read-time">3 min read</span>
-        </div>
-            <h3 class="story-title">호텔보다 더 체계적인 장례식장 운영을 만들다</h3>
-            <p class="story-excerpt">첫 주문부터 NPS까지 연결한 지속 성장 관리 시스템</p>
-          </div>
-          <div class="story-content">
-            
-        <div class="story-meta">
-          <span class="story-category">운영</span>
-          <span class="story-divider">|</span>
-          <span class="story-date">2026.03.10</span>
-          <span class="story-divider">|</span>
-          <span class="story-read-time">3 min read</span>
-        </div>
-            <h3 class="story-title">호텔보다 더 체계적인 장례식장 운영을 만들다</h3>
-            <p class="story-excerpt">첫 주문부터 NPS까지 연결한 지속 성장 관리 시스템</p>
-          </div>
-        </a>
-      </article>
-
-      <article class="story-card">
-        <a href="./article/5ce06471-e022-4bc3-ba3c-b91eb94bcc4d/" class="story-card-link">
-          <div class="story-image">
-            <div class="story-image-placeholder" style="background-image:url('./uploads/1774914944886-pu4tkc-thumb.webp');background-size:cover;background-position:center;"></div>
-          </div>
-          <div class="story-content">
-            
-        <div class="story-meta">
-          <span class="story-category">고객경험</span>
-          <span class="story-divider">|</span>
-          <span class="story-date">2026.02.15</span>
-          <span class="story-divider">|</span>
-          <span class="story-read-time">3 min read</span>
-        </div>
-            <h3 class="story-title">프레시오는 어떻게 장례식장 경험을 바꿨을까?</h3>
-            <p class="story-excerpt">1인 반상차림으로 시작한 작은 변화가 고객 경험과 운영 지표를 함께 바꾼 이야기입니다</p>
-          </div>
-        </a>
-      </article>
-
-      <article class="story-card">
-        <a href="./article/7e201b97-47d4-4e9b-a30e-3c72f4fad131/" class="story-card-link">
-          <div class="story-image">
-            <div class="story-image-placeholder" style="background-image:url('./uploads/1774914992630-170ld9-thumb.webp');background-size:cover;background-position:center;"></div>
-          </div>
-          <div class="story-content">
-            
-        <div class="story-meta">
-          <span class="story-category">브랜드</span>
-          <span class="story-divider">|</span>
-          <span class="story-date">2026.01.20</span>
-          <span class="story-divider">|</span>
-          <span class="story-read-time">3 min read</span>
-        </div>
-            <h3 class="story-title">&#39;아름다운 이별&#39;의 철학을 브랜드 경험으로 완성하다</h3>
-            <p class="story-excerpt">접객·조문·온라인 전 경험을 하나의 기준으로 통합한 BX 재설계 프로젝트</p>
-          </div>
-        </a>
-      </article>
-
-      <article class="story-card landscape">
-        <a href="./article/fe71ce34-5892-47b3-8781-8386a958df31/" class="story-card-link">
-          <div class="story-image">
-            <div class="story-image-placeholder" style="background-image:url('./uploads/1773121613379-jet6rd-thumb.webp');background-size:cover;background-position:center;"></div>
-          </div>
-          <div class="story-content">
-            
-        <div class="story-meta">
-          <span class="story-category">R&amp;D</span>
-          <span class="story-divider">|</span>
-          <span class="story-date">2025.12.10</span>
-          <span class="story-divider">|</span>
-          <span class="story-read-time">3 min read</span>
-        </div>
-            <h3 class="story-title">한 그릇의 기준을 다시 세우다</h3>
-            <p class="story-excerpt">수십 번의 테스트, 하나의 공정표 — 정성을 구조로 바꾼 육개장 개발기</p>
-          </div>
-        </a>
-      </article>
-      </div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="footer-inner">
-      <div class="footer-bottom">
-        <p>&copy; 2026 Freshoh. All rights reserved.</p>
-      </div>
-    </div>
+  <footer class="site-footer">
+    <span class="footer-brand">Freshoh</span>
+    <span class="footer-note">&copy; 2026 Freshoh. All rights reserved.</span>
   </footer>
+
+  <script id="settings-data" type="application/json">{&quot;siteName&quot;:&quot;Freshoh&quot;,&quot;heroLabel&quot;:&quot;Freshoh Works&quot;}</script>
+  <script id="posts-data" type="application/json">[{&quot;id&quot;:&quot;ee6b0440-dd1e-4e34-9f0e-93dd80c09699&quot;,&quot;title&quot;:&quot;한 그릇의 기준을 다시 세우다&quot;,&quot;category&quot;:&quot;R&amp;D&quot;,&quot;excerpt&quot;:&quot;수십 번의 테스트, 하나의 공정표 — 정성을 구조로 바꾼 육개장 개발기&quot;,&quot;thumbnail&quot;:{&quot;url&quot;:&quot;./uploads/1773121613379-jet6rd-hero.webp&quot;,&quot;variants&quot;:{&quot;thumb&quot;:{&quot;url&quot;:&quot;./uploads/1773121613379-jet6rd-thumb.webp&quot;,&quot;width&quot;:640,&quot;height&quot;:429,&quot;format&quot;:&quot;webp&quot;},&quot;body&quot;:{&quot;url&quot;:&quot;./uploads/1773121613379-jet6rd-body.webp&quot;,&quot;width&quot;:1200,&quot;height&quot;:805,&quot;format&quot;:&quot;webp&quot;},&quot;hero&quot;:{&quot;url&quot;:&quot;./uploads/1773121613379-jet6rd-hero.webp&quot;,&quot;width&quot;:1200,&quot;height&quot;:805,&quot;format&quot;:&quot;webp&quot;}},&quot;width&quot;:1200,&quot;height&quot;:805,&quot;format&quot;:&quot;webp&quot;},&quot;thumbnailColor&quot;:&quot;#A0522D&quot;},{&quot;id&quot;:&quot;57bfb3da-ec2f-4308-bf8e-2ca4d67f3704&quot;,&quot;title&quot;:&quot;호텔보다 더 체계적인 장례식장 운영을 만들다&quot;,&quot;category&quot;:&quot;운영&quot;,&quot;excerpt&quot;:&quot;첫 주문부터 NPS까지 연결한 지속 성장 관리 시스템&quot;,&quot;thumbnail&quot;:{&quot;url&quot;:&quot;./uploads/1774914875280-pjb2ml.jpg&quot;,&quot;variants&quot;:{}},&quot;thumbnailColor&quot;:&quot;#c8b8a8&quot;},{&quot;id&quot;:&quot;85963c2a-96af-4a66-892f-c552ed585a23&quot;,&quot;title&quot;:&quot;&#39;아름다운 이별&#39;의 철학을 브랜드 경험으로 완성하다&quot;,&quot;category&quot;:&quot;브랜드&quot;,&quot;excerpt&quot;:&quot;접객·조문·온라인 전 경험을 하나의 기준으로 통합한 BX 재설계 프로젝트&quot;,&quot;thumbnail&quot;:{&quot;url&quot;:&quot;./uploads/1774914992630-170ld9-hero.webp&quot;,&quot;variants&quot;:{&quot;thumb&quot;:{&quot;url&quot;:&quot;./uploads/1774914992630-170ld9-thumb.webp&quot;,&quot;width&quot;:427,&quot;height&quot;:640,&quot;format&quot;:&quot;webp&quot;},&quot;body&quot;:{&quot;url&quot;:&quot;./uploads/1774914992630-170ld9-body.webp&quot;,&quot;width&quot;:853,&quot;height&quot;:1280,&quot;format&quot;:&quot;webp&quot;},&quot;hero&quot;:{&quot;url&quot;:&quot;./uploads/1774914992630-170ld9-hero.webp&quot;,&quot;width&quot;:1066,&quot;height&quot;:1600,&quot;format&quot;:&quot;webp&quot;}},&quot;width&quot;:3751,&quot;height&quot;:5627,&quot;format&quot;:&quot;webp&quot;},&quot;thumbnailColor&quot;:&quot;#8F7154&quot;},{&quot;id&quot;:&quot;c2e8d805-2de4-465a-870d-15d303b80e57&quot;,&quot;title&quot;:&quot;장례지도사, 존엄하고 고귀한 일을 하는 사람들과 올바른 기준을 만들다&quot;,&quot;category&quot;:&quot;운영&quot;,&quot;excerpt&quot;:&quot;첫 주문부터 NPS까지 연결한 지속 성장 관리 시스템&quot;,&quot;thumbnail&quot;:{&quot;url&quot;:&quot;./uploads/1774931210600-05u051-hero.webp&quot;,&quot;width&quot;:2656,&quot;height&quot;:3984,&quot;format&quot;:&quot;webp&quot;,&quot;variants&quot;:{&quot;thumb&quot;:{&quot;url&quot;:&quot;./uploads/1774931210600-05u051-thumb.webp&quot;,&quot;width&quot;:427,&quot;height&quot;:640,&quot;format&quot;:&quot;webp&quot;},&quot;body&quot;:{&quot;url&quot;:&quot;./uploads/1774931210600-05u051-body.webp&quot;,&quot;width&quot;:853,&quot;height&quot;:1280,&quot;format&quot;:&quot;webp&quot;},&quot;hero&quot;:{&quot;url&quot;:&quot;./uploads/1774931210600-05u051-hero.webp&quot;,&quot;width&quot;:1067,&quot;height&quot;:1600,&quot;format&quot;:&quot;webp&quot;}}},&quot;thumbnailColor&quot;:&quot;#c8b8a8&quot;},{&quot;id&quot;:&quot;4ca06927-3c42-48cf-a0e1-c28ad215fcc0&quot;,&quot;title&quot;:&quot;프레시오는 어떻게 장례식장 경험을 바꿨을까?&quot;,&quot;category&quot;:&quot;고객경험&quot;,&quot;excerpt&quot;:&quot;1인 반상차림으로 시작한 작은 변화가 고객 경험과 운영 지표를 함께 바꾼 이야기입니다&quot;,&quot;thumbnail&quot;:{&quot;url&quot;:&quot;./uploads/1774914944886-pu4tkc-hero.webp&quot;,&quot;variants&quot;:{&quot;thumb&quot;:{&quot;url&quot;:&quot;./uploads/1774914944886-pu4tkc-thumb.webp&quot;,&quot;width&quot;:640,&quot;height&quot;:427,&quot;format&quot;:&quot;webp&quot;},&quot;body&quot;:{&quot;url&quot;:&quot;./uploads/1774914944886-pu4tkc-body.webp&quot;,&quot;width&quot;:1280,&quot;height&quot;:853,&quot;format&quot;:&quot;webp&quot;},&quot;hero&quot;:{&quot;url&quot;:&quot;./uploads/1774914944886-pu4tkc-hero.webp&quot;,&quot;width&quot;:1600,&quot;height&quot;:1067,&quot;format&quot;:&quot;webp&quot;}},&quot;width&quot;:7008,&quot;height&quot;:4672,&quot;format&quot;:&quot;webp&quot;},&quot;thumbnailColor&quot;:&quot;#D9CDB8&quot;},{&quot;id&quot;:&quot;e0a97daf-9c76-448b-9607-530eebbcb5a9&quot;,&quot;title&quot;:&quot;장례식장에서도 호텔 수준의 응대 서비스를 구현할 수 있을까&quot;,&quot;category&quot;:&quot;고객경험&quot;,&quot;excerpt&quot;:&quot;1인 반상차림으로 시작한 작은 변화가 고객 경험과 운영 지표를 함께 바꾼 이야기입니다&quot;,&quot;thumbnail&quot;:{&quot;url&quot;:&quot;./uploads/1774931138491-h9zu8w-hero.webp&quot;,&quot;width&quot;:4426,&quot;height&quot;:5896,&quot;format&quot;:&quot;webp&quot;,&quot;variants&quot;:{&quot;thumb&quot;:{&quot;url&quot;:&quot;./uploads/1774931138491-h9zu8w-thumb.webp&quot;,&quot;width&quot;:480,&quot;height&quot;:640,&quot;format&quot;:&quot;webp&quot;},&quot;body&quot;:{&quot;url&quot;:&quot;./uploads/1774931138491-h9zu8w-body.webp&quot;,&quot;width&quot;:961,&quot;height&quot;:1280,&quot;format&quot;:&quot;webp&quot;},&quot;hero&quot;:{&quot;url&quot;:&quot;./uploads/1774931138491-h9zu8w-hero.webp&quot;,&quot;width&quot;:1201,&quot;height&quot;:1600,&quot;format&quot;:&quot;webp&quot;}}},&quot;thumbnailColor&quot;:&quot;#D9CDB8&quot;},{&quot;id&quot;:&quot;0839d2f6-cd07-4d15-be39-7f01e011e9a1&quot;,&quot;title&quot;:&quot;제사상, 망자를 위한 고귀한 식사를 차리다&quot;,&quot;category&quot;:&quot;브랜드&quot;,&quot;excerpt&quot;:&quot;접객·조문·온라인 전 경험을 하나의 기준으로 통합한 BX 재설계 프로젝트&quot;,&quot;thumbnail&quot;:{&quot;url&quot;:&quot;./uploads/1774931578584-0tiabu-hero.webp&quot;,&quot;width&quot;:7008,&quot;height&quot;:4672,&quot;format&quot;:&quot;webp&quot;,&quot;variants&quot;:{&quot;thumb&quot;:{&quot;url&quot;:&quot;./uploads/1774931578584-0tiabu-thumb.webp&quot;,&quot;width&quot;:640,&quot;height&quot;:427,&quot;format&quot;:&quot;webp&quot;},&quot;body&quot;:{&quot;url&quot;:&quot;./uploads/1774931578584-0tiabu-body.webp&quot;,&quot;width&quot;:1280,&quot;height&quot;:853,&quot;format&quot;:&quot;webp&quot;},&quot;hero&quot;:{&quot;url&quot;:&quot;./uploads/1774931578584-0tiabu-hero.webp&quot;,&quot;width&quot;:1600,&quot;height&quot;:1067,&quot;format&quot;:&quot;webp&quot;}}},&quot;thumbnailColor&quot;:&quot;#8F7154&quot;},{&quot;id&quot;:&quot;944bb9b0-0f07-4898-95c9-770fbc264b94&quot;,&quot;title&quot;:&quot;빈소관리사, 고객을 만나는 장례식장 최전선의 서비스&quot;,&quot;category&quot;:&quot;운영&quot;,&quot;excerpt&quot;:&quot;첫 주문부터 NPS까지 연결한 지속 성장 관리 시스템&quot;,&quot;thumbnail&quot;:{&quot;url&quot;:&quot;./uploads/1774931190551-72hf9p-hero.webp&quot;,&quot;width&quot;:6905,&quot;height&quot;:4603,&quot;format&quot;:&quot;webp&quot;,&quot;variants&quot;:{&quot;thumb&quot;:{&quot;url&quot;:&quot;./uploads/1774931190551-72hf9p-thumb.webp&quot;,&quot;width&quot;:640,&quot;height&quot;:426,&quot;format&quot;:&quot;webp&quot;},&quot;body&quot;:{&quot;url&quot;:&quot;./uploads/1774931190551-72hf9p-body.webp&quot;,&quot;width&quot;:1280,&quot;height&quot;:853,&quot;format&quot;:&quot;webp&quot;},&quot;hero&quot;:{&quot;url&quot;:&quot;./uploads/1774931190551-72hf9p-hero.webp&quot;,&quot;width&quot;:1600,&quot;height&quot;:1067,&quot;format&quot;:&quot;webp&quot;}}},&quot;thumbnailColor&quot;:&quot;#c8b8a8&quot;},{&quot;id&quot;:&quot;fc53e38e-f986-4703-805d-b813bac05ce8&quot;,&quot;title&quot;:&quot;미슐랭, 주방 관리의 기술을 도입하다&quot;,&quot;category&quot;:&quot;R&amp;D&quot;,&quot;excerpt&quot;:&quot;수십 번의 테스트, 하나의 공정표 — 정성을 구조로 바꾼 육개장 개발기&quot;,&quot;thumbnail&quot;:{&quot;url&quot;:&quot;./uploads/1774931244304-zzmof2-hero.webp&quot;,&quot;width&quot;:7008,&quot;height&quot;:4672,&quot;format&quot;:&quot;webp&quot;,&quot;variants&quot;:{&quot;thumb&quot;:{&quot;url&quot;:&quot;./uploads/1774931244304-zzmof2-thumb.webp&quot;,&quot;width&quot;:640,&quot;height&quot;:427,&quot;format&quot;:&quot;webp&quot;},&quot;body&quot;:{&quot;url&quot;:&quot;./uploads/1774931244304-zzmof2-body.webp&quot;,&quot;width&quot;:1280,&quot;height&quot;:853,&quot;format&quot;:&quot;webp&quot;},&quot;hero&quot;:{&quot;url&quot;:&quot;./uploads/1774931244304-zzmof2-hero.webp&quot;,&quot;width&quot;:1600,&quot;height&quot;:1067,&quot;format&quot;:&quot;webp&quot;}}},&quot;thumbnailColor&quot;:&quot;#A0522D&quot;},{&quot;id&quot;:&quot;5ce06471-e022-4bc3-ba3c-b91eb94bcc4d&quot;,&quot;title&quot;:&quot;프레시오는 어떻게 장례식장 경험을 바꿨을까?&quot;,&quot;category&quot;:&quot;고객경험&quot;,&quot;excerpt&quot;:&quot;1인 반상차림으로 시작한 작은 변화가 고객 경험과 운영 지표를 함께 바꾼 이야기입니다&quot;,&quot;thumbnail&quot;:{&quot;url&quot;:&quot;./uploads/1774914944886-pu4tkc-hero.webp&quot;,&quot;variants&quot;:{&quot;thumb&quot;:{&quot;url&quot;:&quot;./uploads/1774914944886-pu4tkc-thumb.webp&quot;,&quot;width&quot;:640,&quot;height&quot;:427,&quot;format&quot;:&quot;webp&quot;},&quot;body&quot;:{&quot;url&quot;:&quot;./uploads/1774914944886-pu4tkc-body.webp&quot;,&quot;width&quot;:1280,&quot;height&quot;:853,&quot;format&quot;:&quot;webp&quot;},&quot;hero&quot;:{&quot;url&quot;:&quot;./uploads/1774914944886-pu4tkc-hero.webp&quot;,&quot;width&quot;:1600,&quot;height&quot;:1067,&quot;format&quot;:&quot;webp&quot;}},&quot;width&quot;:7008,&quot;height&quot;:4672,&quot;format&quot;:&quot;webp&quot;},&quot;thumbnailColor&quot;:&quot;#D9CDB8&quot;},{&quot;id&quot;:&quot;7e201b97-47d4-4e9b-a30e-3c72f4fad131&quot;,&quot;title&quot;:&quot;&#39;아름다운 이별&#39;의 철학을 브랜드 경험으로 완성하다&quot;,&quot;category&quot;:&quot;브랜드&quot;,&quot;excerpt&quot;:&quot;접객·조문·온라인 전 경험을 하나의 기준으로 통합한 BX 재설계 프로젝트&quot;,&quot;thumbnail&quot;:{&quot;url&quot;:&quot;./uploads/1774914992630-170ld9-hero.webp&quot;,&quot;variants&quot;:{&quot;thumb&quot;:{&quot;url&quot;:&quot;./uploads/1774914992630-170ld9-thumb.webp&quot;,&quot;width&quot;:427,&quot;height&quot;:640,&quot;format&quot;:&quot;webp&quot;},&quot;body&quot;:{&quot;url&quot;:&quot;./uploads/1774914992630-170ld9-body.webp&quot;,&quot;width&quot;:853,&quot;height&quot;:1280,&quot;format&quot;:&quot;webp&quot;},&quot;hero&quot;:{&quot;url&quot;:&quot;./uploads/1774914992630-170ld9-hero.webp&quot;,&quot;width&quot;:1066,&quot;height&quot;:1600,&quot;format&quot;:&quot;webp&quot;}},&quot;width&quot;:3751,&quot;height&quot;:5627,&quot;format&quot;:&quot;webp&quot;},&quot;thumbnailColor&quot;:&quot;#8F7154&quot;},{&quot;id&quot;:&quot;fe71ce34-5892-47b3-8781-8386a958df31&quot;,&quot;title&quot;:&quot;한 그릇의 기준을 다시 세우다&quot;,&quot;category&quot;:&quot;R&amp;D&quot;,&quot;excerpt&quot;:&quot;수십 번의 테스트, 하나의 공정표 — 정성을 구조로 바꾼 육개장 개발기&quot;,&quot;thumbnail&quot;:{&quot;url&quot;:&quot;./uploads/1773121613379-jet6rd-hero.webp&quot;,&quot;variants&quot;:{&quot;thumb&quot;:{&quot;url&quot;:&quot;./uploads/1773121613379-jet6rd-thumb.webp&quot;,&quot;width&quot;:640,&quot;height&quot;:429,&quot;format&quot;:&quot;webp&quot;},&quot;body&quot;:{&quot;url&quot;:&quot;./uploads/1773121613379-jet6rd-body.webp&quot;,&quot;width&quot;:1200,&quot;height&quot;:805,&quot;format&quot;:&quot;webp&quot;},&quot;hero&quot;:{&quot;url&quot;:&quot;./uploads/1773121613379-jet6rd-hero.webp&quot;,&quot;width&quot;:1200,&quot;height&quot;:805,&quot;format&quot;:&quot;webp&quot;}},&quot;width&quot;:1200,&quot;height&quot;:805,&quot;format&quot;:&quot;webp&quot;},&quot;thumbnailColor&quot;:&quot;#A0522D&quot;}]</script>
+  <script>
+    const settings = JSON.parse(document.getElementById('settings-data').textContent);
+    const posts = JSON.parse(document.getElementById('posts-data').textContent);
+
+    function escapeHTML(str) {
+      const d = document.createElement('div');
+      d.textContent = str == null ? '' : String(str);
+      return d.innerHTML;
+    }
+
+    function normalizeImageAsset(value) {
+      if (!value) return null;
+      if (typeof value === 'string') return { url: value, variants: {} };
+      if (typeof value === 'object' && typeof value.url === 'string') {
+        return { ...value, variants: value.variants || {} };
+      }
+      return null;
+    }
+
+    function getImageUrl(value, preferred) {
+      const asset = normalizeImageAsset(value);
+      const prefs = Array.isArray(preferred) ? preferred : [preferred || 'thumb'];
+      if (!asset) return '';
+      for (const key of prefs) {
+        const variantUrl = asset.variants?.[key]?.url;
+        if (variantUrl) return variantUrl;
+      }
+      return asset.url || '';
+    }
+
+    let lastScroll = 0;
+    window.addEventListener('scroll', () => {
+      const cur = window.scrollY;
+      document.getElementById('site-header').classList.toggle('site-header--hidden', cur > lastScroll && cur > 200);
+      lastScroll = cur;
+    }, { passive: true });
+
+    function createCard(post, isHero) {
+      const card = document.createElement('article');
+      card.className = 'project-card';
+      card.dataset.category = post.category || '';
+
+      const thumbUrl = getImageUrl(post.thumbnail, isHero ? ['hero', 'body', 'thumb'] : ['body', 'thumb']);
+      const thumbColor = escapeHTML(post.thumbnailColor || '#c8b8a8');
+      const safeTitle = escapeHTML(post.title || '');
+      const safeCategory = escapeHTML(post.category || '');
+      const safeExcerpt = escapeHTML(post.excerpt || '');
+      const safeId = encodeURIComponent(post.id);
+
+      const imageContent = thumbUrl
+        ? '<img src="' + thumbUrl + '" alt="' + safeTitle + '" loading="' + (isHero ? 'eager' : 'lazy') + '">'
+        : '<div class="project-card-image-bg" style="background-color:' + thumbColor + ';"></div>';
+
+      card.innerHTML = `
+        <a href="./project/${safeId}/">
+          <div class="project-card-image">${imageContent}</div>
+          <div class="project-card-info">
+            <div class="project-card-sector">${safeCategory}</div>
+            <h2 class="project-card-title">${safeTitle}</h2>
+            ${safeExcerpt ? '<p class="project-card-excerpt">' + safeExcerpt + '</p>' : ''}
+          </div>
+        </a>`;
+
+      return card;
+    }
+
+    const ROW_PATTERN = [1, 2, 3, 1, 2, 1, 3];
+
+    function createRow(type, rowPosts) {
+      const row = document.createElement('div');
+      if (type === 1) {
+        row.className = 'row-hero';
+        row.appendChild(createCard(rowPosts[0], true));
+      } else if (type === 2) {
+        row.className = 'row-pair';
+        rowPosts.forEach((post) => row.appendChild(createCard(post, false)));
+      } else {
+        row.className = 'row-carousel';
+        const cards = rowPosts.map((post) => createCard(post, false));
+        const clones = rowPosts.map((post) => createCard(post, false));
+        cards.forEach((card) => row.appendChild(card));
+        clones.forEach((card) => row.appendChild(card));
+
+        let isDown = false;
+        let startX = 0;
+        let scrollLeft = 0;
+        let userInteracting = false;
+        let resumeTimer = null;
+
+        row.addEventListener('mousedown', (event) => {
+          isDown = true;
+          userInteracting = true;
+          startX = event.pageX - row.offsetLeft;
+          scrollLeft = row.scrollLeft;
+          clearTimeout(resumeTimer);
+        });
+        row.addEventListener('mouseleave', () => { isDown = false; resumeAfterDelay(); });
+        row.addEventListener('mouseup', () => { isDown = false; resumeAfterDelay(); });
+        row.addEventListener('mousemove', (event) => {
+          if (!isDown) return;
+          event.preventDefault();
+          row.scrollLeft = scrollLeft - (event.pageX - row.offsetLeft - startX) * 1.5;
+        });
+        row.addEventListener('touchstart', () => { userInteracting = true; clearTimeout(resumeTimer); }, { passive: true });
+        row.addEventListener('touchend', () => { resumeAfterDelay(); });
+
+        function resumeAfterDelay() {
+          resumeTimer = setTimeout(() => { userInteracting = false; }, 3000);
+        }
+
+        function autoScroll() {
+          if (!userInteracting && row.isConnected) {
+            row.scrollLeft += 0.5;
+            const halfScroll = row.scrollWidth / 2;
+            if (halfScroll > 0 && row.scrollLeft >= halfScroll) {
+              row.scrollLeft -= halfScroll;
+            }
+          }
+          requestAnimationFrame(autoScroll);
+        }
+
+        setTimeout(() => requestAnimationFrame(autoScroll), 100);
+      }
+      return row;
+    }
+
+    function buildFilters(allPosts) {
+      const categories = [...new Set(allPosts.map((post) => post.category).filter(Boolean))];
+      const bar = document.getElementById('filter-bar');
+
+      const allBtn = document.createElement('button');
+      allBtn.className = 'filter-btn active';
+      allBtn.textContent = 'All';
+      allBtn.dataset.category = '';
+      bar.appendChild(allBtn);
+
+      categories.forEach((category) => {
+        const btn = document.createElement('button');
+        btn.className = 'filter-btn';
+        btn.textContent = category;
+        btn.dataset.category = category;
+        bar.appendChild(btn);
+      });
+
+      bar.addEventListener('click', (event) => {
+        const btn = event.target.closest('.filter-btn');
+        if (!btn) return;
+        bar.querySelectorAll('.filter-btn').forEach((button) => button.classList.remove('active'));
+        btn.classList.add('active');
+        renderRows(allPosts, btn.dataset.category);
+      });
+    }
+
+    function renderRows(allPosts, filterCategory) {
+      const container = document.getElementById('portfolio-rows');
+      const filtered = filterCategory
+        ? allPosts.filter((post) => post.category === filterCategory)
+        : allPosts;
+
+      container.innerHTML = '';
+      if (!filtered.length) {
+        container.innerHTML = '<p style="padding:80px 40px;text-align:center;color:#999;">No projects found.</p>';
+        return;
+      }
+
+      let cursor = 0;
+      let patternIndex = 0;
+
+      while (cursor < filtered.length) {
+        const count = ROW_PATTERN[patternIndex % ROW_PATTERN.length];
+        const slice = filtered.slice(cursor, cursor + count);
+        if (!slice.length) break;
+        const rowType = slice.length < count ? Math.min(slice.length, count) : count;
+        container.appendChild(createRow(rowType, slice));
+        cursor += slice.length;
+        patternIndex += 1;
+      }
+    }
+
+    buildFilters(posts);
+    renderRows(posts, '');
+  </script>
 </body>
 </html>

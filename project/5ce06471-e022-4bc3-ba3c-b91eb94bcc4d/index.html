@@ -9,36 +9,52 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <link rel="stylesheet" href="../../styles.css">
+  <style>
+    html, body { overflow-x: hidden; }
+    .project-body .article-rendered::after { content:''; display:table; clear:both; }
+  </style>
 </head>
 <body>
-  <header class="header">
+  <header class="site-header" id="site-header">
     <div class="header-inner">
-      <a href="../../" class="logo">Freshoh</a>
-      <nav class="header-nav">
-        <a href="../../" class="nav-link">Stories</a>
+      <a href="../../" class="site-logo">Freshoh</a>
+      <nav class="site-nav">
+        <a href="../../">Work</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
       </nav>
     </div>
   </header>
 
-  <section class="article-hero">
-    <div class="article-hero-bg" id="hero-bg"><img src="../../uploads/1774914944886-pu4tkc-hero.webp" alt="프레시오는 어떻게 장례식장 경험을 바꿨을까?" srcset="../../uploads/1774914944886-pu4tkc-thumb.webp 640w, ../../uploads/1774914944886-pu4tkc-body.webp 1280w, ../../uploads/1774914944886-pu4tkc-hero.webp 1600w" sizes="100vw" loading="eager" decoding="async" fetchpriority="high"></div>
-    <div class="article-hero-overlay"></div>
-    <div class="article-hero-content">
-      <div class="article-hero-meta">
-        <span class="article-hero-category">고객경험</span>
-        <span class="story-divider" style="color:rgba(255,255,255,0.5);">|</span>
-        <span class="article-hero-date">2026.02.15</span>
-      </div>
-      <h1 class="article-hero-title">프레시오는 어떻게 장례식장 경험을 바꿨을까?</h1>
-    </div>
-  </section>
+  <div class="project-hero" id="project-hero"><img src="../../uploads/1774914944886-pu4tkc-hero.webp" alt="프레시오는 어떻게 장례식장 경험을 바꿨을까?" srcset="../../uploads/1774914944886-pu4tkc-thumb.webp 640w, ../../uploads/1774914944886-pu4tkc-body.webp 1280w, ../../uploads/1774914944886-pu4tkc-hero.webp 1600w" sizes="100vw" loading="eager" decoding="async" fetchpriority="high"></div>
 
-  <article class="article-body">
-    <a href="../../" class="article-back">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-      All stories
-    </a>
-    <div class="article-rendered" id="article-content"><p>장례식장에서의 식사 경험. 전통적인 장례식장 상차림은 효율성을 중심으로 설계되었습니다. 많은 사람들을 빠르게 먹여야 하니까요. 하지만 조문객 입장은 다릅니다. 누군가 옆에서 밥을 덜어주고, 국을 퍼주는 과정에서 "빨리 먹어야 하나"라는 불안감이 생깁니다.</p>
+  <div class="project-header" id="project-header">
+    <div class="project-header-main">
+      <h1 class="project-title" id="project-title">프레시오는 어떻게 장례식장 경험을 바꿨을까?</h1>
+      <p class="project-intro" id="project-intro">1인 반상차림으로 시작한 작은 변화가 고객 경험과 운영 지표를 함께 바꾼 이야기입니다</p>
+    </div>
+    <aside class="project-meta" id="project-meta">
+      <div class="project-meta-item">
+        <div class="project-meta-label">Sector</div>
+        <div class="project-meta-value">고객경험</div>
+      </div>
+      <div class="project-meta-item">
+        <div class="project-meta-label">Client</div>
+        <div class="project-meta-value">Freshoh</div>
+      </div>
+      <div class="project-meta-item">
+        <div class="project-meta-label">Scope</div>
+        <div class="project-meta-value">Customer Experience</div>
+      </div>
+      <div class="project-meta-item">
+        <div class="project-meta-label">Partner</div>
+        <div class="project-meta-value">Freshoh</div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="project-body">
+    <div class="article-rendered" id="project-content"><p>장례식장에서의 식사 경험. 전통적인 장례식장 상차림은 효율성을 중심으로 설계되었습니다. 많은 사람들을 빠르게 먹여야 하니까요. 하지만 조문객 입장은 다릅니다. 누군가 옆에서 밥을 덜어주고, 국을 퍼주는 과정에서 "빨리 먹어야 하나"라는 불안감이 생깁니다.</p>
 <p>프레시오는 이 문제를 보았습니다. 처음 팀이 본 건 메뉴표가 아니라 식사 장면이었습니다. 그리고 질문을 바꿨습니다.</p>
 <figure class="article-gallery article-gallery--full block-width--full gallery-ratio--4-3"><img src="../../uploads/1774914757446-z0vcmt-body.webp" alt="" srcset="../../uploads/1774914757446-z0vcmt-thumb.webp 640w, ../../uploads/1774914757446-z0vcmt-body.webp 1280w, ../../uploads/1774914757446-z0vcmt-hero.webp 1600w" sizes="100vw" loading="lazy" decoding="async"></figure>
 <div class="article-spacer--lg"></div>
@@ -56,18 +72,35 @@
 <div class="article-spacer--lg"></div>
 <div class="article-chapter"><span class="article-chapter__label">CHAPTER THREE</span><div class="article-chapter__title">경험이 달라지면, 숫자도 결국 따라옵니다</div></div>
 <p>1인 반상차림 도입 후, 쉴낙원의 식수 전환율이 눈에 띄게 올랐습니다. 기존에는 조문객의 약 60%가 식사를 선택했다면, 이제는 75% 이상이 식사를 합니다. 객단가도 15% 개선되었습니다.</p>
-<div class="article-table"><table><tr><td>지표</td><td>도입 전</td><td>도입 후</td><td>변화</td></tr><tr><td>식수 전환율</td><td>60%</td><td>75%+</td><td>+15%p</td></tr><tr><td>객단가</td><td>기준</td><td>+15%</td><td>↑</td></tr><tr><td>NPS 평균</td><td>42</td><td>78</td><td>+36p</td></tr><tr><td>조문객 키워드</td><td>"무난하다"</td><td>"정돈되어 있다"</td><td>긍정 변화</td></tr></table></div>
+<div class="article-table"><table><tr><th>지표</th><th>도입 전</th><th>도입 후</th><th>변화</th></tr><tr><td>식수 전환율</td><td>60%</td><td>75%+</td><td>+15%p</td></tr><tr><td>객단가</td><td>기준</td><td>+15%</td><td>↑</td></tr><tr><td>NPS 평균</td><td>42</td><td>78</td><td>+36p</td></tr><tr><td>조문객 키워드</td><td>"무난하다"</td><td>"정돈되어 있다"</td><td>긍정 변화</td></tr></table></div>
 <p>구글 리뷰, SNS, 입소문에서 "무난하다"는 표현이 사라졌습니다. 대신 "정돈되어 있다", "깔끔하다", "신경 쓴 느낌이 난다"는 표현이 늘어났습니다.</p>
-<div class="article-delimiter">...</div>
+<div class="article-delimiter">* * *</div>
 <p>프레시오가 복원한 건 상차림이 아니라, 대접의 감각입니다. 사람을 기준으로 설계하면, 신뢰는 자연스럽게 숫자로 이어집니다.</p></div>
-  </article>
+  </div>
 
-  <footer class="footer">
-    <div class="footer-inner">
-      <div class="footer-bottom">
-        <p>&copy; 2026 Freshoh. All rights reserved.</p>
+  <div class="next-project" id="next-project">
+    <a href="../../project/7e201b97-47d4-4e9b-a30e-3c72f4fad131/">
+      <div class="next-project-text">
+        <div class="next-project-label">Next Project</div>
+        <h3 class="next-project-title">&#39;아름다운 이별&#39;의 철학을 브랜드 경험으로 완성하다</h3>
+        <p class="next-project-sector">브랜드</p>
       </div>
-    </div>
+      <div class="next-project-image"><img src="../../uploads/1774914992630-170ld9-body.webp" alt="&#39;아름다운 이별&#39;의 철학을 브랜드 경험으로 완성하다" srcset="../../uploads/1774914992630-170ld9-thumb.webp 427w, ../../uploads/1774914992630-170ld9-body.webp 853w, ../../uploads/1774914992630-170ld9-hero.webp 1066w" sizes="(min-width: 1200px) 50vw, 100vw" loading="lazy" decoding="async"></div>
+    </a>
+  </div>
+
+  <footer class="site-footer">
+    <span class="footer-brand">Freshoh</span>
+    <span class="footer-note">&copy; 2026 Freshoh. All rights reserved.</span>
   </footer>
+
+  <script>
+    let lastScroll = 0;
+    window.addEventListener('scroll', () => {
+      const cur = window.scrollY;
+      document.getElementById('site-header').classList.toggle('site-header--hidden', cur > lastScroll && cur > 200);
+      lastScroll = cur;
+    }, { passive: true });
+  </script>
 </body>
 </html>
